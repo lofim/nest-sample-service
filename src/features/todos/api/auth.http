@@ -1,0 +1,8 @@
+@BASE_URL = http://localhost:8081/realms/application/protocol/openid-connect/token
+
+### Login
+POST {{BASE_URL}}
+Accept: application/json
+Content-Type: application/x-www-form-urlencoded
+
+client_id=application&client_secret=p7Hd3kJnyRud63YJptSg8MVsV0rgosSY&username=martin&password=ma90rtin&grant_type=password&scope=app
